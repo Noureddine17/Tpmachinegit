@@ -1,7 +1,6 @@
 # Projet TP Git
 
-○ **Nom du projet : Projet Git – Groupe 17**
-○ 17 étant votre numéro de groupe sur MyGES
+**Nom du projet : Groupe 17 (le groupe le plus jolie + chiffre premier + noureddine est trop jolie + je sais pas quoi faire en attendant que mes 2 camarades plutot lent finisse ducoup je pars en monologue ici, (on est trop fort))**
 
 Bienvenue dans ce petit TP Git.
 
